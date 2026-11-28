@@ -1,0 +1,83 @@
+{
+  "feature_names": [
+    "Gender",
+    "Married",
+    "Dependents",
+    "Education",
+    "Self_Employed",
+    "ApplicantIncome",
+    "CoapplicantIncome",
+    "LoanAmount",
+    "Loan_Amount_Term",
+    "Credit_History",
+    "Property_Area_Semiurban",
+    "Property_Area_Urban"
+  ],
+  "class_names": [
+    "Rejected",
+    "Approved"
+  ],
+  "accuracy": 0.8537,
+  "feature_ranges": {
+    "Gender": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "Married": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "Dependents": [
+      0.0,
+      3.0,
+      0.0
+    ],
+    "Education": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "Self_Employed": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "ApplicantIncome": [
+      150.0,
+      81000.0,
+      3812.5
+    ],
+    "CoapplicantIncome": [
+      0.0,
+      41667.0,
+      1188.5
+    ],
+    "LoanAmount": [
+      9.0,
+      700.0,
+      128.0
+    ],
+    "Loan_Amount_Term": [
+      12.0,
+      480.0,
+      360.0
+    ],
+    "Credit_History": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "Property_Area_Semiurban": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "Property_Area_Urban": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  }
+}
