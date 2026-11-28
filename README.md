@@ -3,7 +3,7 @@
 A small Streamlit app that predicts whether a loan application will be **Approved** or **Rejected**,
 and shows the model's confidence and a probability chart.
 
-**Live app:** _add your Streamlit link here after deploying_
+**Live app:** https://mlweek6task-dlheyhsjmy5dxzgib4rgws.streamlit.app/
 
 ## Dataset
 Loan Prediction dataset (`loan_prediction.csv`, Kaggle) – 614 loan applications, 12 input columns.
